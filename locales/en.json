@@ -1,0 +1,32 @@
+{
+	"messages": {
+		"totp.title": "Two-factor authentication",
+		"totp.about": "Protect your sign-in with a TOTP authenticator app.",
+		"totp.login": "Sign in to manage two-factor authentication.",
+		"totp.login_field": "2FA code (if enabled)",
+		"totp.login_hint": "Enter a 6-digit authenticator code or a recovery code; leave blank if not enabled.",
+		"totp.status_label": "Status",
+		"totp.enabled": "Enabled",
+		"totp.disabled": "Disabled",
+		"totp.confirmed_at": "Enabled",
+		"totp.recovery_left": "Remaining recovery codes",
+		"totp.setup_intro": "Works with 1Password, Bitwarden, Google Authenticator, Apple Passwords, and any standard TOTP app. Secrets are encrypted with X25519.",
+		"totp.begin": "Set up authenticator",
+		"totp.secret_hint": "Add this key to your authenticator app (or import the otpauth URI below), then enter the 6-digit code to activate:",
+		"totp.copy_secret": "Copy key",
+		"totp.copied": "Copied",
+		"totp.confirm_field": "6-digit code",
+		"totp.confirm": "Verify and enable",
+		"totp.recovery_warning": "Save these one-time recovery codes now. They will not be shown again:",
+		"totp.copy_codes": "Copy all recovery codes",
+		"totp.disable_heading": "Disable two-factor authentication",
+		"totp.disable_field": "Current 6-digit code or recovery code",
+		"totp.disable": "Disable 2FA",
+		"totp.admin_reset_heading": "Staff: reset member 2FA",
+		"totp.admin_reset_hint": "Enter a member handle or user ID to clear their two-factor enrollment.",
+		"totp.admin_reset_field": "Member handle or ID",
+		"totp.admin_reset_submit": "Reset 2FA",
+		"totp.admin_reset_done": "Two-factor authentication has been reset for this member.",
+		"totp.admin_reset_noop": "This member did not have two-factor authentication enabled."
+	}
+}

@@ -1,0 +1,57 @@
+@layer plugin {
+	.totp-page {
+		display: grid;
+		gap: 1rem;
+	}
+	.totp-card {
+		display: grid;
+		gap: 0.75rem;
+		padding: 1rem;
+		justify-items: start;
+	}
+	.totp-status-row {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.75rem;
+		width: 100%;
+	}
+	.totp-heading {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.375rem;
+		font-weight: 700;
+	}
+	.totp-meta {
+		color: var(--c-text-weak);
+		font-size: 0.875rem;
+	}
+	.totp-secret-box {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.5rem;
+	}
+	.totp-secret {
+		font-size: 0.9375rem;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		padding: 0.375rem 0.625rem;
+		border: 1px solid var(--c-line-soft);
+	}
+	.totp-uri {
+		color: var(--c-text-weak);
+		font-size: 0.75rem;
+		overflow-wrap: anywhere;
+		font-family: monospace;
+	}
+	.totp-codes {
+		width: 100%;
+		padding: 0.75rem;
+		border: 1px solid var(--c-line-soft);
+		font-family: monospace;
+		font-size: 0.875rem;
+		line-height: 1.6;
+		overflow-x: auto;
+	}
+}

@@ -1,0 +1,32 @@
+{
+	"messages": {
+		"totp.title": "Autenticação de dois fatores",
+		"totp.about": "Proteja o seu início de sessão com uma aplicação autenticadora TOTP.",
+		"totp.login": "Inicie sessão para gerir a autenticação de dois fatores.",
+		"totp.login_field": "Código 2FA (se ativo)",
+		"totp.login_hint": "Introduza um código de 6 dígitos ou código de recuperação; deixe em branco se não estiver ativo.",
+		"totp.status_label": "Estado",
+		"totp.enabled": "Ativo",
+		"totp.disabled": "Desativado",
+		"totp.confirmed_at": "Ativado",
+		"totp.recovery_left": "Códigos de recuperação restantes",
+		"totp.setup_intro": "Compatível com 1Password, Bitwarden, Google Authenticator, Apple Passwords e qualquer aplicação TOTP padrão. Os segredos são cifrados com X25519.",
+		"totp.begin": "Configurar autenticador",
+		"totp.secret_hint": "Adicione esta chave à sua aplicação autenticadora (ou importe o URI otpauth abaixo) e introduza o código de 6 dígitos:",
+		"totp.copy_secret": "Copiar chave",
+		"totp.copied": "Copiado",
+		"totp.confirm_field": "Código de 6 dígitos",
+		"totp.confirm": "Verificar e ativar",
+		"totp.recovery_warning": "Guarde agora estes códigos de recuperação únicos. Não voltarão a ser mostrados:",
+		"totp.copy_codes": "Copiar códigos de recuperação",
+		"totp.disable_heading": "Desativar autenticação de dois fatores",
+		"totp.disable_field": "Código atual de 6 dígitos ou código de recuperação",
+		"totp.disable": "Desativar 2FA",
+		"totp.admin_reset_heading": "Administração: repor 2FA de membro",
+		"totp.admin_reset_hint": "Introduza o identificador (handle) ou ID do membro para remover a vinculação 2FA.",
+		"totp.admin_reset_field": "Handle ou ID do membro",
+		"totp.admin_reset_submit": "Repor 2FA",
+		"totp.admin_reset_done": "A autenticação de dois fatores deste membro foi reposta.",
+		"totp.admin_reset_noop": "Este membro não tinha autenticação de dois fatores ativa."
+	}
+}
